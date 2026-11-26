@@ -21,6 +21,7 @@ Slides and recordings of past sessions are listed below.
 | Date | Topic | Presenter | Materials |
 |------|-------|-----------|-----------|
 | 10/11/2026 | Introduction to RL & Value-Based Foundations | Mario Chacón-Falcón | [📊 slides](https://rl-readinggroup.github.io/assets/slides/RL1.pdf) · [🎥 video](https://youtu.be/4iNQiqC3REs) |
+| 25/11/2026 | Deep Q-Learning & Extensions | Daniel Corrales | [📊 slides](https://rl-readinggroup.github.io/assets/slides/RL2.pdf) · [🎥 video](https://youtu.be/ffwvN6X59w0) |
 
 ---
 
