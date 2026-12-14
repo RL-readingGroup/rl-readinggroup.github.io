@@ -23,9 +23,9 @@ This is a **tentative programme**: dates, topics and presenters may change. [Joi
 | ---- | ----- | --------- |
 | Nov 10, 2026 | Introduction to RL & Value-Based Methods (MDPs, Bellman Equations, DP, Monte Carlo & SARSA) | [Mario Chacón-Falcón](https://mchacon28.github.io) |
 | Nov 25, 2026  | Deep Q-Learning & Extensions | [Daniel Corrales](https://danielcorralesalonso.github.io/index.html) |
-| Dec 9, 2026  | Policy Gradients & PPO | [Pablo G. Arce](https://pablogarciarce.github.io/) |
-| Dec 16, 2026 | RL as Inference | [Miguel Santos Pascual](https://miguelsantpasc.github.io/) |
-| Jan 13, 2027 | LLMs & RL | TBD |
+| Dec 16, 2026 | Policy Gradients & PPO | [Pablo G. Arce](https://pablogarciarce.github.io/) |
+| Jan 13, 2027 | RL as Inference | [Miguel Santos Pascual](https://miguelsantpasc.github.io/) |
+| TBD | LLMs & RL | TBD |
 | Jan 20, 2027 | Multi-Objective RL (MORL) | TBD |
 | Feb 3, 2027 | Online Planning & MPC | [Alberto Torrejón](https://www.torrejonvalenzuela.net/) |
 | Feb 17, 2027 | World Models & Dyna | [JA Rodriguez-Aguilar](https://jariiia.github.io/) |
