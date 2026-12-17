@@ -22,6 +22,7 @@ Slides and recordings of past sessions are listed below.
 |------|-------|-----------|-----------|
 | 10/11/2026 | Introduction to RL & Value-Based Foundations | Mario Chacón-Falcón | [📊 slides](https://rl-readinggroup.github.io/assets/slides/RL1.pdf) · [🎥 video](https://youtu.be/4iNQiqC3REs) |
 | 25/11/2026 | Deep Q-Learning & Extensions | Daniel Corrales | [📊 slides](https://rl-readinggroup.github.io/assets/slides/RL2.pdf) · [🎥 video](https://youtu.be/ffwvN6X59w0) |
+| 16/12/2026 | Policy Gradients & PPO | Pablo G. Arce | [📊 slides](https://rl-readinggroup.github.io/assets/slides/RL3.pdf) · [🎥 video](https://youtu.be/ktRf33x09gI) · [💻 code](https://rl-readinggroup.github.io/assets/code/session3.zip) |
 
 ---
 
