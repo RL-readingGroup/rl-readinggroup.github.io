@@ -19,6 +19,10 @@ nav_order: 2
 {: .highlight }
 This is a **tentative programme**: dates, topics and presenters may change. [Join our Discord](/join) for meeting links and updates!
 
+📆 **Add the sessions to your calendar** (it updates automatically when the schedule changes):
+
+[Google Calendar](https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Frl-readinggroup.github.io%2Fassets%2Frlrg_schedule.ics){: .btn .btn-outline } [Apple / Outlook desktop](webcal://rl-readinggroup.github.io/assets/rlrg_schedule.ics){: .btn .btn-outline } [Outlook.com](https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Frl-readinggroup.github.io%2Fassets%2Frlrg_schedule.ics){: .btn .btn-outline } [Download .ics](/assets/rlrg_schedule.ics){: .btn .btn-outline }
+
 | Date | Topic | Presenter |
 | ---- | ----- | --------- |
 | Nov 10, 2026 | Introduction to RL & Value-Based Methods (MDPs, Bellman Equations, DP, Monte Carlo & SARSA) | [Mario Chacón-Falcón](https://mchacon28.github.io) |
