@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RL Reading Group//Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RL Reading Group
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:introduction-to-rl-value-based-methods-m@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20261110T120000
+DTEND;TZID=Europe/Madrid:20261110T130000
+SUMMARY:RL Reading Group: Introduction to RL & Value-Based Methods (MDPs\, 
+ Bellman Equations\, DP\, Monte Carlo & SARSA) (Mario Chacón-Falcón)
+DESCRIPTION:Speaker: Mario Chacón-Falcón\nMeeting link and updates on our
+  Discord.\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:deep-q-learning-extensions@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20261125T120000
+DTEND;TZID=Europe/Madrid:20261125T130000
+SUMMARY:RL Reading Group: Deep Q-Learning & Extensions (Daniel Corrales)
+DESCRIPTION:Speaker: Daniel Corrales\nMeeting link and updates on our Disco
+ rd.\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:policy-gradients-ppo@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20261216T120000
+DTEND;TZID=Europe/Madrid:20261216T130000
+SUMMARY:RL Reading Group: Policy Gradients & PPO (Pablo G. Arce)
+DESCRIPTION:Speaker: Pablo G. Arce\nMeeting link and updates on our Discord
+ .\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:rl-as-inference@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270113T120000
+DTEND;TZID=Europe/Madrid:20270113T130000
+SUMMARY:RL Reading Group: RL as Inference (Miguel Santos Pascual)
+DESCRIPTION:Speaker: Miguel Santos Pascual\nMeeting link and updates on our
+  Discord.\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:multi-objective-rl-morl@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270120T120000
+DTEND;TZID=Europe/Madrid:20270120T130000
+SUMMARY:RL Reading Group: Multi-Objective RL (MORL)
+DESCRIPTION:Meeting link and updates on our Discord.\nhttps://rl-readinggro
+ up.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:online-planning-mpc@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270203T120000
+DTEND;TZID=Europe/Madrid:20270203T130000
+SUMMARY:RL Reading Group: Online Planning & MPC (Alberto Torrejón)
+DESCRIPTION:Speaker: Alberto Torrejón\nMeeting link and updates on our Dis
+ cord.\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:world-models-dyna@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270217T120000
+DTEND;TZID=Europe/Madrid:20270217T130000
+SUMMARY:RL Reading Group: World Models & Dyna (JA Rodriguez-Aguilar)
+DESCRIPTION:Speaker: JA Rodriguez-Aguilar\nMeeting link and updates on our 
+ Discord.\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:multi-agent-rl-1@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270303T120000
+DTEND;TZID=Europe/Madrid:20270303T130000
+SUMMARY:RL Reading Group: Multi-Agent RL (1) (Si Liu)
+DESCRIPTION:Speaker: Si Liu\nMeeting link and updates on our Discord.\nhttp
+ s://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:multi-agent-rl-2@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270317T120000
+DTEND;TZID=Europe/Madrid:20270317T130000
+SUMMARY:RL Reading Group: Multi-Agent RL (2)
+DESCRIPTION:Meeting link and updates on our Discord.\nhttps://rl-readinggro
+ up.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:bayesian-rl-exploration@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270331T120000
+DTEND;TZID=Europe/Madrid:20270331T130000
+SUMMARY:RL Reading Group: Bayesian RL & Exploration
+DESCRIPTION:Meeting link and updates on our Discord.\nhttps://rl-readinggro
+ up.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:partial-observability-sequence-models@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270408T120000
+DTEND;TZID=Europe/Madrid:20270408T130000
+SUMMARY:RL Reading Group: Partial Observability & Sequence Models (Daniel P
+ ulido-Cortázar)
+DESCRIPTION:Speaker: Daniel Pulido-Cortázar\nMeeting link and updates on o
+ ur Discord.\nhttps://rl-readinggroup.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:adversarial-risk-analysis@rl-readinggroup.github.io
+DTSTAMP:20261222T130537Z
+DTSTART;TZID=Europe/Madrid:20270422T120000
+DTEND;TZID=Europe/Madrid:20270422T130000
+SUMMARY:RL Reading Group: Adversarial Risk Analysis
+DESCRIPTION:Meeting link and updates on our Discord.\nhttps://rl-readinggro
+ up.github.io/schedule
+URL:https://rl-readinggroup.github.io/schedule
+END:VEVENT
+END:VCALENDAR
